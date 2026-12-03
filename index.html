@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT MARKET — Texnologiya va Qurilmalar Do‘koni</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Yuqori navigatsiya paneli -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="IT MARKET bosh sahifa">
+        <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="210" height="52" fill="none">
+          <defs>
+            <linearGradient id="itGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#38bdf8" />
+              <stop offset="100%" stop-color="#818cf8" />
+            </linearGradient>
+            <linearGradient id="bagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#22d3ee" />
+              <stop offset="100%" stop-color="#6366f1" />
+            </linearGradient>
+          </defs>
+          <g transform="translate(6, 6)">
+            <rect x="0" y="0" width="52" height="52" rx="14" fill="#0f172a" stroke="url(#itGrad)" stroke-width="2" />
+            <path d="M18 16V13C18 8.58172 21.5817 5 26 5C30.4183 5 34 8.58172 34 13V16" stroke="url(#bagGrad)" stroke-width="2.5" stroke-linecap="round" />
+            <rect x="11" y="16" width="30" height="25" rx="6" fill="url(#bagGrad)" fill-opacity="0.16" stroke="url(#bagGrad)" stroke-width="2" />
+            <path d="M18 25L23 29L18 33" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="27" y1="33" x2="34" y2="33" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="31" cy="24" r="2.2" fill="#22d3ee" />
+          </g>
+          <text x="70" y="34" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="0.5" fill="#ffffff">
+            IT <tspan fill="url(#itGrad)">MARKET</tspan>
+          </text>
+          <text x="71" y="50" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#94a3b8">
+            TECH &amp; HARDWARE STORE
+          </text>
+        </svg>
+      </a>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Noutbuk, klaviatura, SSD qidiring..." />
+      </div>
+
+      <nav class="nav-links">
+        <a href="#catalog">Katalog</a>
+        <a href="#benefits">Afzalliklar</a>
+        <button type="button" class="cart-btn" id="openCartBtn">
+          Savat <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Asosiy banner (Hero) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Yangi avlod IT texnologiyalari</span>
+        <h1>Dasturchilar, geymerlar va ofis uchun <span>ishonchli texnika</span></h1>
+        <p>
+          IT MARKET da rasmiy kafolatga ega noutbuklar, mexanik klaviaturalar,
+          monitorlar va kompyuter ehtiyot qismlarini qulay narxda toping.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">Mahsulotlarni ko‘rish</a>
+          <a href="#benefits" class="btn btn-secondary">Nega aynan biz?</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="stat-item">
+          <strong>24 oy</strong>
+          <span>Rasmiy kafolat</span>
+        </div>
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Original mahsulot</span>
+        </div>
+        <div class="stat-item">
+          <strong>Tezkor</strong>
+          <span>Yetkazib berish</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog bo‘limi -->
+  <main class="container section" id="catalog">
+    <div class="section-header">
+      <h2>Mahsulotlar katalogi</h2>
+      <div class="category-filters" id="categoryFilters">
+        <button type="button" class="filter-btn active" data-category="all">Barchasi</button>
+        <button type="button" class="filter-btn" data-category="laptop">Noutbuklar</button>
+        <button type="button" class="filter-btn" data-category="peripheral">Aksessuarlar</button>
+        <button type="button" class="filter-btn" data-category="storage">Xotira va qismlar</button>
+      </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+  </main>
+
+  <!-- Afzalliklar -->
+  <section class="section benefits-section" id="benefits">
+    <div class="container">
+      <h2>IT MARKET afzalliklari</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <h3>Tekshirilgan sifat</h3>
+          <p>Har bir qurilma sotuvga chiqarilishidan oldin texnik ko‘rikdan o‘tkaziladi.</p>
+        </div>
+        <div class="benefit-card">
+          <h3>Qulay buyurtma</h3>
+          <p>Savatga qo‘shing, narxni bir zumda hisoblang va buyurtmani rasmiylashtiring.</p>
+        </div>
+        <div class="benefit-card">
+          <h3>Texnik maslahat</h3>
+          <p>Vazifangizga mos konfiguratsiya tanlashda yordam beramiz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 IT MARKET. Barcha huquqlar himoyalangan.</p>
+      <p>Aloqa: info@itmarket.uz</p>
+    </div>
+  </footer>
+
+  <!-- Savat modal oynasi -->
+  <div class="modal-overlay" id="cartModal" aria-hidden="true">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Sizning savatingiz</h3>
+        <button type="button" class="close-btn" id="closeCartBtn" aria-label="Yopish">✕</button>
+      </div>
+      <div class="modal-body" id="cartItemsContainer"></div>
+      <div class="modal-footer">
+        <div class="total-row">
+          <span>Jami summa:</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button type="button" class="btn btn-primary full-width" id="checkoutBtn">
+          Buyurtma berish
+        </button>
+        <p class="order-message" id="orderMessage"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
